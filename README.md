@@ -7,8 +7,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/visuals/contribution-streak-dark-a06af83ab287aa82.svg">
-    <img src="assets/visuals/contribution-streak-light-28b32e29b27aa0c4.svg" width="720" alt="GitHub 总贡献数、当前连续贡献和最长连续贡献">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/visuals/contribution-streak-dark-294385042b0c546f.svg">
+    <img src="assets/visuals/contribution-streak-light-64279262d2dda1dd.svg" width="720" alt="GitHub 总贡献数、当前连续贡献和最长连续贡献">
   </picture>
 </p>
 
